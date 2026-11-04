@@ -323,162 +323,168 @@ This list represents the principal works consulted in constructing the *Ruiju My
 33. **Nakada, Norio (1955)**
     * Nakada, Norio. "Ruiju Myōgishō Shiyōsha no Tame ni" (For Users of the *Ruiju Myōgishō*). In *Ruiju Myōgishō*, Vol. 2: *Kana Index, Kanji Index*, 1–41. Tokyo: Kazama Shobō, 1955.
 
-34. **Nakamura, Munehiko (1983)**
+34. **Nakamura, Munehiko (1980)**
+    * Nakamura, Munehiko. “Kanchiin-bon *Ruiju Myōgishō* Hotei Shikō” (A Preliminary Study toward the Correction of the Kanchiin Manuscript of the *Ruiju Myōgishō*). *Kuntengo to Kunten Shiryō*, no. 64 (1980): 64–74.
+
+35. **Nakamura, Munehiko (1983)**
     * Nakamura, Munehiko. *Kujōbon Monzen Kokunshū* (Old Japanese Readings in the Kujō Text of the *Wén Xuǎn*). Tokyo: Kazama Shobō, 1983.
 
-35. **Nishihara, Kazuyuki (1988)**
+36. **Nakamura, Munehiko (1987)**
+    * Nakamura, Munehiko. “*Ruiju Myōgishō* Wakun no Teii” (Establishing the Proper Correspondence of Japanese Glosses in the *Ruiju Myōgishō*). *Kokugo Kokubun* 56, no. 9 (1987): 14–28.
+
+37. **Nishihara, Kazuyuki (1988)**
     * Nishihara, Kazuyuki. "Zushoryōbon *Ruiju Myōgishō* Shoin no 'Ruiun' to wa Nani ka" (What is the Citation Term 'Ruiun' — meaning 'Cited in *Rui* (*Ruionketsu*)' — Found in the Zushoryōbon *Ruiju Myōgishō*?). In *Wakan Hikaku Bungaku Kenkyū no Shomondai* (Various Issues in the Study of Japanese and Chinese Comparative Literature), edited by Wakan Hikaku Bungakkai, *Wakan Hikaku Bungaku Sōsho* (Series on Japanese and Chinese Comparative Literature) 8, 65–81. Tokyo: Kyūko Shoin, 1988.
 
-36. **Nishihata, Yukio (1971)**
+38. **Nishihata, Yukio (1971)**
     * Nishihata, Yukio. "Ruiju Myōgishō ni okeru Gosha no Kōsatsu" (A Study of Scribal Errors in the *Ruiju Myōgishō*). *Kuntengo to Kunten Shiryō* 45 (1971): 37–54.
 
-37. **Numoto, Katsuaki (1978)**
+39. **Numoto, Katsuaki (1978)**
     * Numoto, Katsuaki. "Zushoryōbon *Ruiju Myōgishō* 'Shingō On (Waon)' Ron: Zokuchō" (A Supplementary Study on the 'Shingō Phonetic Readings (Japanese Readings)' in the Zushoryōbon *Ruiju Myōgishō*). *Kokugo to Kokubungaku* 55, no. 10 (1978): 54–68.
 
-38. **Okada, Mareo (1944)**
+40. **Okada, Mareo (1944)**
     * Okada, Mareo. *Ruiju Myōgishō no Kenkyū* (Research on the *Ruiju Myōgishō*). Kyoto: Ichijō Shobō, 1944.
 
-39. **Ōtsuki, Makoto (2018)**
+41. **Ōtsuki, Makoto (2018)**
     * Ōtsuki, Makoto. "*Ruiju Myōgishō Kanchi-in bon* Kaidai" (Bibliographical Introduction to the *Ruiju Myōgishō*, Kanchi-in Manuscript). In *Ruiju Myōgishō Kanchi-in bon San: Sō* (*Ruiju Myōgishō*, Kanchi-in Manuscript, Volume 3: Monk Section), edited by Tenri Daigaku Fuzoku Tenri Toshokan (Tenri Central Library), *Shin Tenri Toshokan Zempon Sōsho* (New Tenri Library Rare Books Series) 11, 1–32. Tokyo: Yagi Shoten, 2018.
 
-40. **Ōtsuki, Makoto (2019)**
+42. **Ōtsuki, Makoto (2019)**
     * Ōtsuki, Makoto. *Heian Jidai Jisho Ronkō: Jisho to Zairyō* (Studies on Heian Period Dictionaries: Dictionaries and Materials). Tokyo: Yoshikawa Kōbunkan, 2019.
 
-41. **Sadakari, Itoku (1983)**
+43. **Sadakari, Itoku (1983)**
     * Sadakari, Itoku. "Kanchi-in bon *Ruiju Myōgishō* no Keisei ni kansuru Kōsatsu: Sono 1, Jijun o meguru Mondai" (A Study on the Formation of the Kanchi-in manuscript *Ruiju Myōgishō*: Part 1, Problems Concerning Character Order). Paper presented at the 48th Meeting of the Kuntengo Gakkai (Society for Kunten Language Research), Kyoto, May 20, 1983.
 
-42. **Sadakari, Itoku (1998)**
+44. **Sadakari, Itoku (1998)**
     * Sadakari, Itoku. *Shinsen Jikyō no Kenkyū* (A Study of the *Shinsen Jikyō*). Tokyo: Kyūko Shoin, 1998.
 
-43. **Sakai, Kenji (1967)**
+45. **Sakai, Kenji (1967)**
     * Sakai, Kenji. "Ruiju Myōgishō no Jijun to Bushu Hairetsu" (Character Order and Radical Arrangement in the *Ruiju Myōgishō*). In *Honpō Jishoshi Ronsō: Yamada Yoshio Tsuioku* (Collected Papers on the History of Dictionaries in Japan: In Memory of Yamada Yoshio), edited by Yamada Tadao, 191–258. Tokyo: Sanseidō, 1967.
 
-44. **Sasaki, Isamu (1988)**
+46. **Sasaki, Isamu (1988)**
     * Sasaki, Isamu. "Tenri Toshokan-zō Shōhei 7-nen Shahon *Saishōōkyō Ongi* no Seikaku: *Ruiju Myōgishō* Shohon to no Hikaku o Chūshin ni" (The Nature of the 1352 Manuscript of the *Saishōōkyō Ongi* held by the Tenri Library: Focusing on Comparison with Various Manuscripts of the *Ruiju Myōgishō*). *Kamakura Jidaigo Kenkyū* 11 (1988): 261–294.
 
-45. **Suzuki, Yūya (2020)**
+47. **Suzuki, Yūya (2020)**
     * Suzuki, Yūya. "Kaihenbon *Ruiju Myōgishō* ni okeru *Waonchū* no Keishō to Zōho ni tsuite" (On the Inheritance and Expansion of *Waon* Annotations in the Revised *Ruiju Myōgishō*). *Kuntengo to Kunten Shiryō* 144 (2020): 82–104.
 
-46. **Suzuki, Yūya (2021)**
+48. **Suzuki, Yūya (2021)**
     * Suzuki, Yūya. "Kaihenbon *Ruiju Myōgishō* no *Goonchū* to *Kyōtsū Sohon* ni tsuite" (On the *Go'on* Annotations and the Common Ancestor Text of the Revised *Ruiju Myōgishō*). *Kokugo Kokubun* 90, no. 2 (2021): 27–57.
 
-47. **Takase, Shōichi (1978)**
+49. **Takase, Shōichi (1978)**
     * Takase, Shōichi. "Wakun yori mita '*Shinsen Jikyō*' to '*Kanchi-in bon Ruiju Myōgishō*' ni tsuite" (On the *Shinsen Jikyō* and the Kanchi-in bon *Ruiju Myōgishō* Viewed from their *Wakun*). *Gobun Kenkyū*, nos. 44/45 (1978): 103–114.
 
-48. **Takahashi, Hiroyuki (2006)**
+50. **Takahashi, Hiroyuki (2006)**
     * Takahashi, Hiroyuki. "*Zushoryōbon Ruiju Myōgishō* Shoin *Kobun Kōkyō* no Wakun ni tsuite" (On the Wakun for the *Gǔwén Xiàojīng* Cited in the *Zushoryōbon Ruiju Myōgishō*). *Kokubungaku Ronkō* (Tsuru Bunka Daigaku), no. 42 (2006): 14–21.
 
-49. **Takahashi, Hiroyuki (2007)**
+51. **Takahashi, Hiroyuki (2007)**
     * Takahashi, Hiroyuki. "*Zushoryōbon Ruiju Myōgishō* Shoin *Ganshi Kakun* no Wakun ni tsuite" (On the Wakun for the *Yánshì Jiāxùn* Cited in the *Zushoryōbon Ruiju Myōgishō*). *Kokubungaku Ronkō* (Tsuru Bunka Daigaku), no. 43 (2007): 15–26.
 
-50. **Tamura, Natsuki (1997a)**
+52. **Tamura, Natsuki (1997a)**
     * Tamura, Natsuki. "*Kanroku Jisho* to Kanchi-in bon *Ruiju Myōgishō* no Hikaku: Zushoryōbon *Ruiju Myōgishō* o Kaizai to shite" (A Comparison of the *Gānlù Zìshū* and the Kanchi-in Manuscript *Ruiju Myōgishō*: With the Zushoryōbon *Ruiju Myōgishō* as an Intermediary). *Kokugogaku Kenkyū to Shiryō* 21 (1997): 1–12.
 
-51. **Tamura, Natsuki (1997b)**
+53. **Tamura, Natsuki (1997b)**
     * Tamura, Natsuki. "Kanchi-in bon *Ruiju Myōgishō* to *Ryūgan Shukan* no Seiji / Itaīji no Kisai no Hikaku" (A Comparison of the Descriptions of Standard and Variant Characters in the Kanchi-in Manuscript *Ruiju Myōgishō* and the *Lóngkān Shǒujiàn*). *Kamakura Jidaigo Kenkyū* 20 (1997): 145–165.
 
-52. **Tamura, Natsuki (1998a)**
+54. **Tamura, Natsuki (1998a)**
     * Tamura, Natsuki. "*Kanroku Jisho* to Kanchi-in bon *Ruiju Myōgishō* no Seiji / Itaīji no Hikaku" (A Comparison of the Standard and Variant Characters in the *Gānlù Zìshū* and the Kanchi-in Manuscript *Ruiju Myōgishō*). *Kokubungaku Kenkyū* 125 (1998): 81–90.
 
-53. **Tamura, Natsuki (1998b)**
+55. **Tamura, Natsuki (1998b)**
     * Tamura, Natsuki. "Kanchi-in bon *Ruiju Myōgishō* to *Ryūgan Shukan* ni okeru Kanji Jitai no Kisai no Hikaku: Itaīji ga Renzoku shite Shirusareru Keishiki ni tsuite" (A Comparison of the Descriptions of Kanji Forms in the Kanchi-in Manuscript *Ruiju Myōgishō* and the *Lóngkān Shǒujiàn*: On the Format Where Variant Characters are Recorded Consecutively). *Waseda Nihongo Kenkyū* 6 (1998): 1–12.
 
-54. **Tamura, Natsuki (1999)**
+56. **Tamura, Natsuki (1999)**
     * Tamura, Natsuki. "Kanchi-in bon *Ruiju Myōgishō* ni okeru Jukugo ni Mochīrareru Kanji Jitai ni tsuite" (On the Kanji Forms Used in Compounds in the Kanchi-in Manuscript *Ruiju Myōgishō*). *Kamakura Jidaigo Kenkyū* 22 (1999): 144–163.
 
-55. **Tamura, Natsuki (2000a)**
+57. **Tamura, Natsuki (2000a)**
     * Tamura, Natsuki. "Kanchi-in bon *Ruiju Myōgishō* to *Ryūgan Shukyō* no Kanji Kōmoku no Ruijisei" (Similarities in Kanji Entries between the Kanchi-in Manuscript *Ruiju Myōgishō* and the *Lóngkān Shǒujìng*). *Kuntengo to Kunten Shiryō* 105 (2000): 40–52.
 
-56. **Tamura, Natsuki (2000b)**
+58. **Tamura, Natsuki (2000b)**
     * Tamura, Natsuki. "Zushoryōbon *Ruiju Myōgishō* to Kanchi-in bon *Ruiju Myōgishō* no Kisai Naiyō no Hikaku: Wakun to Jitai Chūki ni Chūmoku shite" (A Comparison of the Recorded Content in the Zushoryōbon *Ruiju Myōgishō* and the Kanchi-in Manuscript *Ruiju Myōgishō*: Focusing on Wakun and Annotations on Character Form). *Kamakura Jidaigo Kenkyū* 23 (2000): 691–707.
 
-57. **Tsukishima, Hiroshi (1950)**
+59. **Tsukishima, Hiroshi (1950)**
     * Tsukishima, Hiroshi. "Ruiju Myōgishō no Wakun no Genryū ni Tsuite" (On the Origins of *Wakun* in the *Ruiju Myōgishō*). *Kokugo to Kokubungaku* 27, no. 7 (1950): 42–52. (Reprinted in Tsukishima 2016).
 
-58. **Tsukishima, Hiroshi (1959)**
+60. **Tsukishima, Hiroshi (1959)**
     * Tsukishima, Hiroshi. "Kundoku Shijō no Zushoryōbon *Ruiju Myōgishō*" (The Zushoryōbon *Ruiju Myōgishō* in the History of Kundoku Reading). *Kokugogaku* 37 (1959): 35–53. (Reprinted in Tsukishima 1963).
 
-59. **Tsukishima, Hiroshi (1969a)**
+61. **Tsukishima, Hiroshi (1969a)**
     * Tsukishima, Hiroshi. "Kaihenbon-kei *Ruiju Myōgishō* no Seiritsu Jiki ni Tsuite" (On the Formation Period of the Revised Lineage *Ruiju Myōgishō*). In *Fukuda Yoshisuke Kyōju Taikan Kinen Ronbunshū* (Collection of Papers Commemorating the Retirement of Professor Fukuda Yoshisuke), edited by Kyūshū Daigaku Bungakubu Kokugo Kokubungaku Kenkyūshitsu Fukuda Yoshisuke Kyōju Taikan Kinen Jigyōkai (Kyushu University Faculty of Letters Japanese Language and Literature Department Professor Fukuda Yoshisuke Retirement Commemoration Committee), 249–259. Fukuoka, 1969. (Reprinted in Tsukishima 2016).
 
-60. **Tsukishima, Hiroshi (1969b)**
+62. **Tsukishima, Hiroshi (1969b)**
     * Tsukishima, Hiroshi. "Kokugo Shiryō to shite no Zushoryōbon *Ruiju Myōgishō*" (The Zushoryōbon *Ruiju Myōgishō* as a Japanese Language Historical Source). In *Zushoryōbon Ruiju Myōgishō* (Facsimile Edition of the Zushoryōbon *Ruiju Myōgishō*), 29–43. Tokyo: Benseisha, 1969. (Reprinted in Tsukishima 2016).
 
-61. **Tsukishima, Hiroshi (1973)**
+63. **Tsukishima, Hiroshi (1973)**
     * Tsukishima, Hiroshi. "Shingō *Daibannyakyō* Onkun ni Tsuite" (On the *Shingō Daibannyakyō Onkun*). In *Nagasawa Sensei Koki Kinen Toshogaku Ronshū* (Collection of Papers on Bibliology Commemorating the 70th Birthday of Professor Nagasawa), edited by Nagasawa Sensei Koki Kinen Toshogaku Ronshū Kankōkai (Publication Committee for the Collection...), 403–423. Tokyo: Sanseidō, 1973. (Reprinted in Tsukishima 2016).
 
-62. **Tsukishima, Hiroshi (1988)**
+64. **Tsukishima, Hiroshi (1988)**
     * Tsukishima, Hiroshi. "Kaihenbon-kei *Ruiju Myōgishō* Itsubun Shōken" (Brief Observations on Fragments of the Revised Lineage *Ruiju Myōgishō*). *Kamakura Jidaigo Kenkyū* 11 (1988): 5–38.
 
-63. **Tsukishima, Hiroshi (2016)**
+65. **Tsukishima, Hiroshi (2016)**
     * Tsukishima, Hiroshi. *Kojisho to Ongi* (Old Dictionaries and Phonetic/Semantic Glosses). *Tsukishima Hiroshi Chosakushū* (Collected Works of Tsukishima Hiroshi), vol. 3. Tokyo: Kyūko Shoin, 2016.
 
-64. **Wada, Kei (2005)**
+66. **Wada, Kei (2005)**
     * Wada, Kei. "Hōbodai-in bon *Ruiju Myōgishō* to Kanchi-in bon to no Hikaku kara: Te no Bu o Chūshin ni shite" (From a Comparison between the Hōbodai-in Manuscript *Ruiju Myōgishō* and the Kanchi-in Manuscript: Focusing on the Hand Radical Section). *Kokubungaku Tōsa*, no. 17 (2005): 126–137.
 
-65. **Wada, Kei (2006)**
+67. **Wada, Kei (2006)**
     * Wada, Kei. "Hōbodai-in bon *Ruiju Myōgishō* to Kanchi-in bon to no Hikaku kara: Ki no Bu o Chūshin ni shite" (From a Comparison between the Hōbodai-in Manuscript *Ruiju Myōgishō* and the Kanchi-in Manuscript: Focusing on the Tree Radical Section). *Kokubungaku Tōsa*, no. 18 (2006): 228–239.
 
-66. **Watanabe, Minoru (1960)**
+68. **Watanabe, Minoru (1960)**
     * Watanabe, Minoru. "Sainnenjibon Renjō-in bon *Ruiju Myōgishō* ni Tsuite: Kansai Daigaku Genzōhon no Shōkai o Ki ni Gen *Myōgishō* no Hensei no Suitei ni Oyobu" (On the Sainnenji and Renjō-in Manuscripts of the *Ruiju Myōgishō*: Extending to an Estimation of the Original *Myōgishō*'s Compilation on the Occasion of Introducing the Manuscript Currently Held by Kansai University). In *Shimada Kyōju Koki Kinen Kokubungaku Ronshū* (Collection of Japanese Literature Papers Commemorating the 70th Birthday of Professor Shimada), edited by Kansai Daigaku Kokubungakkai (Kansai University Japanese Literature Society), 375–404. Suita, 1960.
 
-67. **Watanabe, Osamu (1953)**
+69. **Watanabe, Osamu (1953)**
     * Watanabe, Osamu. "Zushoryōbon *Ruiju Myōgishō* to Ishiyamadera-zō Hon *Daihannyakyō Jishō* to ni Tsuite" (On the Zushoryōbon *Ruiju Myōgishō* and the Ishiyamadera Manuscript *Daihannyakyō Jishō*). *Kokugogaku* 13 (1953): 35–50.
 
-68. **Yamada, Kenzō (1997)**
+70. **Yamada, Kenzō (1997)**
     * Yamada, Kenzō. "*Myōgishō* no Bushu Kensaku Shisutemu Kōchiku ni tsuite" (On Building a Radical Search System for the *Myōgishō*). *Aichi Gakuin Daigaku Kyōyōbu Kiyō* 44, no. 3 (1997): 169–200.
 
-69. **Yamada, Kenzō (2020)**
+71. **Yamada, Kenzō (2020)**
     * Yamada, Kenzō. "Jisho Seikatsushi to Gengoshi: Kaihenbon-kei *Ruiju Myōgishō* Ihon Hikaku kara" (Social History of Dictionaries and Language History: From a Comparison of Variant Manuscripts of the Revised *Ruiju Myōgishō* Lineage). *Kuntengo to Kunten Shiryō* 144 (2020): 130–151.
 
-70. **Yamamoto, Hideto (1985a)**
+72. **Yamamoto, Hideto (1985a)**
     * Yamamoto, Hideto. "Kaihenbon *Ruiju Myōgishō* ni okeru *Monzen* Kun no Zōho ni tsuite" (On the Augmentation of *Wén Xuǎn* Readings in the Revised Lineage *Ruiju Myōgishō*). *Kokubungaku Kō*, no. 105 (1985): 35–51.
 
-71. **Yamamoto, Hideto (1985b)**
+73. **Yamamoto, Hideto (1985b)**
     * Yamamoto, Hideto. "Renjō-in bon *Ruiju Myōgishō* no Seiritsu ni tsuite: Ishitsu na Honbun o Yūsuru Bubun no Sonzai to sono Sojō" (On the Formation of the Renjō-in manuscript *Ruiju Myōgishō*: The Existence and Origin of Sections with Heterogeneous Text). *Kamakura Jidaigo Kenkyū* 8 (1985): 134–159.
 
-72. **Yamamoto, Hideto (1988)**
+74. **Yamamoto, Hideto (1988)**
     * Yamamoto, Hideto. "*Ruiju Myōgishō* ni okeru *Wamyō Ruijushō* o Shutten to suru Wakun no Sesshuhō ni tsuite: Gensenbon Hensan, Kaihen, Kaihengo no Zōho, no San Dankai ni Chakumoku shite" (On the Method of Adopting *Wakun* Sourced from the *Wamyō Ruijushō* in the *Ruiju Myōgishō*: Focusing on Three Stages—Original Compilation, Revision, and Post-Revision Augmentation). *Hiroshima Daigaku Bungakubu Kiyō* (Bulletin of the Faculty of Letters, Hiroshima University) 47 (1988): 1–28.
 
-73. **Yamamoto, Hideto (1990)**
+75. **Yamamoto, Hideto (1990)**
     * Yamamoto, Hideto. "Zushoryōbon *Ruiju Myōgishō* ni okeru Shingō *Daibannyakyō* Onkun no In'yōhō ni tsuite: Eizan Bunko-zō *Sokushinshō* Shoin no Shingō *Daibannyakyō* Onkun to no Hikaku yori" (On the Citation Method of the *Shingō Daibannyakyō Onkun* in the Zushoryōbon *Ruiju Myōgishō*: A Comparison with the *Shingō Daibannyakyō Onkun* Cited in the *Sokushinshō* held by the Eizan Bunko). *Kuntengo to Kunten Shiryō* 85 (1990): 1–29.
 
-74. **Yamamoto, Hideto (2000)**
+76. **Yamamoto, Hideto (2000)**
     * Yamamoto, Hideto. "*Ruiju Myōgishō* ni okeru *Shiki* no Kun no Sairoku ni tsuite: Zushoryōbon ni okeru Fusairoku no Kun o Chūshin ni" (On the Recording of *Shǐjì* Readings in the *Ruiju Myōgishō*: Focusing on Readings Not Recorded in the Zushoryōbon). *Kamakura Jidaigo Kenkyū* 23 (2000): 466–491.
 
-75. **Yamamoto, Hideto (2001)**
+77. **Yamamoto, Hideto (2001)**
     * Yamamoto, Hideto. "Zushoryōbon *Ruiju Myōgishō* ni okeru Shutten Muhyōji no Wakun ni tsuite: Kokuso no Kun to no Kakawari o Chūshin ni" (On Wakun with No Source Indication in the Zushoryōbon *Ruiju Myōgishō*: Focusing on the Relationship with Readings in Japanese Texts). *Kōchidai Kokubun*, no. 32 (2001): 48–72.
 
-76. **Yamamoto, Hideto (2003)**
+78. **Yamamoto, Hideto (2003)**
     * Yamamoto, Hideto. "Hōbodai-in bon *Ruiju Myōgishō* ni tsuite: Kanchi-in bon to no Hikaku yori" (On the Hōbodai-in Manuscript *Ruiju Myōgishō*: From a Comparison with the Kanchi-in Manuscript). *Kuntengo to Kunten Shiryō* 111 (2003): 20–30.
 
-77. **Yamamoto, Hideto (2011)**
+79. **Yamamoto, Hideto (2011)**
     * Yamamoto, Hideto. "Kaihenbon *Ruiju Myōgishō* ni okeru 'Azumabito un' ni tsuite (Jō): *Shinsen Jikyō* to no Kankei o Chūshin ni" (On "Azumabito un" [Cited by Easterners/People from Eastern Japan] in the Revised *Ruiju Myōgishō* (Part 1): Focusing on the Relationship with the *Shinsen Jikyō*). In *Kokugo Goishi no Kenkyū 30* (Research in the History of Japanese Vocabulary 30), edited by Kokugo Goishi Kenkyūkai (Society for the Historical Study of Japanese Vocabulary), 145–157. Osaka: Izumi Shoin, 2011.
 
-78. **Yamamoto, Hideto (2012)**
+80. **Yamamoto, Hideto (2012)**
     * Yamamoto, Hideto. "Kaihenbon *Ruiju Myōgishō* ni okeru 'Azumabito un' ni tsuite (Ge): Go to shite no Seikaku / Imi no Tankyū" (On "Azumabito un" [Cited by Easterners/People from Eastern Japan] in the Revised *Ruiju Myōgishō* (Part 2): Exploring its Nature and Meaning as Language). In *Kokugo Goishi no Kenkyū 31* (Research in the History of Japanese Vocabulary 31), edited by Kokugo Goishi Kenkyūkai (Society for the Historical Study of Japanese Vocabulary), 169–194. Osaka: Izumi Shoin, 2012.
 
-79. **Yamamoto, Shingo (1991)**
+81. **Yamamoto, Shingo (1991)**
     * Yamamoto, Shingo. "Keiō Gijuku Toshokan-zō *Shōryōshū Ryakuchū* Shuttenkō: *Ruiju Myōgishō* kara no In'yō o Chūshin to shite" (A Study of the Sources of the *Shōryōshū Ryakuchū* Held by the Keio University Library: Focusing on Citations from the *Ruiju Myōgishō*). *Kamakura Jidaigo Kenkyū* 14 (1991): 32–55.
 
-80. **Yoshida, Kanehiko (1954a)**
+82. **Yoshida, Kanehiko (1954a)**
     * Yoshida, Kanehiko. "Zushoryōbon *Ruiju Myōgishō* Shuttenkō (Jō)" (A Study of Sources for the Zushoryōbon *Ruiju Myōgishō* (Part 1)). *Kuntengo to Kunten Shiryō* 2 (1954): 61–80. (Reprinted in Yoshida 2013).
 
-81. **Yoshida, Kanehiko (1954b)**
+83. **Yoshida, Kanehiko (1954b)**
     * Yoshida, Kanehiko. "Zushoryōbon *Ruiju Myōgishō* Shuttenkō (Chū)" (A Study of Sources for the Zushoryōbon *Ruiju Myōgishō* (Part 2)). *Kuntengo to Kunten Shiryō* 3 (1954): 203–236. (Reprinted in Yoshida 2013).
 
-82. **Yoshida, Kanehiko (1955)**
+84. **Yoshida, Kanehiko (1955)**
     * Yoshida, Kanehiko. "Zushoryōbon *Ruiju Myōgishō* Shuttenkō (Ge Ichi)" (A Study of Sources for the Zushoryōbon *Ruiju Myōgishō* (Part 3a)). *Kuntengo to Kunten Shiryō* 5 (1955): 73–98. (Reprinted in Yoshida 2013).
 
-83. **Yoshida, Kanehiko (2013)**
+85. **Yoshida, Kanehiko (2013)**
     * Yoshida, Kanehiko. *Kojisho to Kokugo* (Old Dictionaries and the Japanese Language). Kyoto: Rinsen Shoten, 2013.
 
-84. **Zhāng, Xīnfāng (2017)**
+86. **Zhāng, Xīnfāng (2017)**
     * Zhāng, Xīnfāng. "'Chūbun'-chū no Kanji Jitai no Kisai kara Mita Kaihenbon-kei *Ruiju Myōgishō*" (The Revised Manuscript Lineage *Ruiju Myōgishō* Viewed from the Descriptions of Kanji Forms in the "Chūbun" [Original Glosses]). *Kenkyū Ronshū* (Hokkaidō Daigaku Bungaku Kenkyūka), no. 17 (2017): 83–94.
 
-85. **Zhāng, Xīnfāng (2018)**
+87. **Zhāng, Xīnfāng (2018)**
     * Zhāng, Xīnfāng. "Kanchi-in bon *Ruiju Myōgishō* ni okeru Shōji Jitai Chūki ni tsuite" (On the Small-Character Annotations on Character Forms in the Kanchi-in Manuscript *Ruiju Myōgishō*). *Kanji Bunka Kenkyū* 9 (2018): 79–91.
 
-86. **Zhāng, Xīnfāng (2019)**
+88. **Zhāng, Xīnfāng (2019)**
     * Zhāng, Xīnfāng. "Kaihenbon *Ruiju Myōgishō* no Keishutsu Jitai ni tsuite" (On the Head Characters Presented in the Revised *Ruiju Myōgishō*). *Kenkyū Ronshū* (Hokkaidō Daigaku Daigakuin Bungakuin), 19 (2019): 283–292.
 
