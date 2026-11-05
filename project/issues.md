@@ -7,39 +7,21 @@
 
 各 Review Trial の詳細な経緯・根拠・検証記録は、`governance/review-trials/REVIEW_TRIAL_NNN.md` を参照。
 
-2026年7月28日時点の状況。
+2026年7月28日時点の状況（§1 は2026年11月5日に更新）。
 
 ---
 
 ## 1. 翻訳状況に関する項目 (Translation Status)
 
-`05-annotation-policy/` と `06-typesetting/` のレビュー（Review Trial 011, 012）で見つかった、
-英語版ページの翻訳状況に関する2種類の課題。詳細は [translation-backlog.md](./translation-backlog.md) を参照。
+現時点で未解決の項目はない。
 
-### Translation Pending（未翻訳）
+以前ここに記載していた次の2件は、いずれも解決済みである。
 
-`05-annotation-policy/` の5ページの英語版は、"Under preparation." の表示自体は正しいが、
-本文が日本語のまま英語版に残っている（意図的な要約ではなく、翻訳が単に未着手の状態）。
+- `05-annotation-policy/` の `05-03`〜`05-07` の英語版（本文が日本語のまま残っていた）:
+  全ページ翻訳済み。`05-05`、`05-06` の見出し重複も解消している。
+- `06-04-vscode-texlive.en.md`（意図的な要約）: 2026年8月1日に全訳完了。
 
-- `05-03-jitaichu-formats.en.md`
-- `05-04-onchu-problems.en.md`
-- `05-05-gichu-quantity.en.md`
-- `05-06-wakun-materials.en.md`
-- `05-07-annotation-examples.en.md`
-
-このうち `05-05`, `05-06` は、正しい英語見出し(H1)の直後に未翻訳の日本語見出しがそのまま残る、という
-付随的な構造上の不具合も持つ（本文が未翻訳である間は個別修正の対象にならない）。
-
-出典: Review Trial 011, UR1・UR2。
-
-### Intentional Summary（意図的な要約）
-
-`06-04-vscode-texlive.en.md` は、"Under preparation." の表示はなく、正しい英文で書かれた要約になっている
-（「詳細は日本語版を参照」という一文で締めくくられる）。これは `I18N_POLICY.md` §7 の
-"English summary available" に相当し、上記の Translation Pending とは性質が異なる
-（誤りではなく、意図的にスコープを絞った状態）。
-
-出典: Review Trial 012, UR1。
+翻訳状況の最新の一覧は [translation-backlog.md](./translation-backlog.md) を参照。
 
 ---
 
@@ -75,3 +57,5 @@ Requires Confirmation ではなく Allowed 相当だが、記事内容そのも�
 - 2026-07-28: 項目6を更新（05-04 も修正済みに反映）、項目7（05-04 の記載漏れ・脱字の疑い）を追加。
 - 2026-07-28: 項目7を解決済みとして削除。脱字はプロジェクトオーナーが `05-04-onchu-problems.ja.md` を直接修正。
   「同音字注」「仮名音注」「声点」の本文は `08-05-dhsjr.md` の記述を要約のうえ ja/en 両版に追記。
+- 2026-11-05: §1（翻訳状況）を更新。`05-03`〜`05-07` の英語版と `06-04` の英語版が翻訳済みであることを
+  `translation-backlog.md` で確認し、未翻訳・要約の記載を解決済みとして整理。
