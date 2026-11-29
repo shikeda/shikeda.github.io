@@ -1,7 +1,7 @@
 ---
 title: "プログラミング環境はいりません！公式ChatGPTアプリとGitHubで始める古辞書データの調べ方"
 date: "2026-11-29"
-draft: true
+draft: false
 description: "Windows・Mac版の公式ChatGPTアプリ（Codex）とGitHubを使って、公開中の古辞書データ（KRM）を検索・集計・Excel保存する方法をQ&A形式でまとめる"
 tags:
 - "KRM"
