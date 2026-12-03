@@ -1,7 +1,7 @@
 ---
 title: "プログラミング環境はいりません！公式ChatGPTアプリで始める古辞書データの調べ方（ローカル版）"
 date: "2026-12-03"
-draft: true
+draft: false
 description: "作業場パッケージ krm-lite をダウンロードして公式ChatGPTアプリ（Codex）で開き、古辞書データ（KRM など）と手元の調査資料を、日本語の指示だけで検索・集計・照合する方法をQ&A形式でまとめる"
 tags:
 - "KRM"
