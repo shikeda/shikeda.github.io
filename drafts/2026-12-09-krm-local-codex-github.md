@@ -1,6 +1,6 @@
 ---
 title: "手元の研究資料と公開データを突き合わせる！公式ChatGPTアプリ（Codex）活用術（応用編）"
-date: "2026-12-01"
+date: "2026-12-09"
 draft: true
 description: "Windows・Mac版の公式ChatGPTアプリ（Codex）の作業場所を「このコンピューター」に切り替え、GitHubの公開古辞書データ（KRM）と手元の調査資料を組み合わせて分析する方法をQ&A形式でまとめる"
 tags:
