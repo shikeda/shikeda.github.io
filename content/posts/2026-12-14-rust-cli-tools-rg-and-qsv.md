@@ -150,6 +150,22 @@ source ~/.zshrc
 これで、`#` で始まるコメント行が常にスキップされるようになります。
 （なお、ヘッダ行がなくデータ行から始まるファイルの場合は、各コマンドに `-n` オプションを付けます。）
 
+さきほどうまくいかなかった `qsv headers` は次のように適切に表示されます。
+
+```text
+$ qsv headers ~/Hdic_data/krm/krm_wakun.tsv
+1   wakun_id
+2   definition_seq_id
+3   kazama_location
+4   hanzi_entry
+5   wakun_elements
+6   wakun_form
+7   wakun_standard_hanzi
+8   wakun_variant_in_hanzi
+9   variant_hanzi_for_wakun
+10  japan_knowledge_id
+```
+
 ---
 
 ## 4. `qsv` の便利な使い方
@@ -169,7 +185,7 @@ qsv count krm_wakun.tsv
 qsv stats krm_wakun.tsv --cardinality | qsv select field,type,min_length,max_length,nullcount,cardinality | qsv table
 
 # 特定の列の出現頻度（表記揺れや異常値のチェック）
-qsv frequency -s 列名 --limit 20 krm_wakun.tsv | qsv table
+qsv frequency -s wakun_form --limit 20 krm_wakun.tsv | qsv table
 
 ```
 
@@ -177,7 +193,7 @@ qsv frequency -s 列名 --limit 20 krm_wakun.tsv | qsv table
 
 ```bash
 # 特定の列を対象に正規表現検索（-v で不一致行を抽出）
-qsv search -s 和訓列 "ヤハラ" krm_wakun.tsv | qsv table
+qsv search -s wakun_form "やはら" krm_wakun.tsv | qsv table
 
 # 必要な列だけを取り出す（列名でも列番号でも指定可）
 qsv select 1,4,5 krm_wakun.tsv > subset.tsv
@@ -186,7 +202,7 @@ qsv select 1,4,5 krm_wakun.tsv > subset.tsv
 qsv join --left ID列 krm_wakun.tsv ID列 krm_main.tsv > merged.tsv
 
 # 指定列の重複行だけを別ファイルに書き出す（検品用）
-qsv dedup -s 列名 --dupes-output dupes.tsv krm_wakun.tsv > /dev/null
+qsv dedup -s wakun_form --dupes-output dupes.tsv krm_wakun.tsv > /dev/null
 
 ```
 
