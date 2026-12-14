@@ -1,7 +1,7 @@
 ---
 title: "Rust製CLIツール ripgrep（rg）と qsv の導入と活用法（WSL2 / macOS）"
 date: "2026-12-14"
-draft: true
+draft: false
 description: "人文系のTSV・XMLを扱う環境向けに、高速検索の ripgrep（rg）と巨大TSV/CSVを集計する qsv の導入手順、WSL2・macOSでのつまずき、コメント行付きTSVの扱いをまとめる"
 tags:
 - "Rust"
