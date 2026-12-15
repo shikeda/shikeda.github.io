@@ -1,7 +1,7 @@
 ---
 title: "KRM検索Webアプリでさまざまな検索を試す：四字書の切替・異体字・和訓・編者注"
-date: "YYYY-MM-DD"
-draft: true
+date: "2026-12-15"
+draft: false
 description: "手元のKRM検索Webアプリで、四字書の切替検索、複製本の所在確認、異体字・ひらがな／カタカナ、編者注（remarks）の調べ方を、具体例つきで紹介する"
 tags:
 - "KRM"
