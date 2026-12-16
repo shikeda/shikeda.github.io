@@ -32,7 +32,7 @@ The first example is relatively straightforward.
 * `hanzi_entry`: 姡
 * `original_entry`: 活
 * `definition`: 今
-* `remarks`: The **`Headword`** is a scribal error. It has been corrected to '姡' based on the Kōzan-ji, Renshō-in, and Sainen-ji manuscripts, all of which have '姡'.
+* `remarks`: The **`Headword`** is a scribal error. It has been corrected to '姡' based on the Kōzan-ji, Renjō-in, and Sainen-ji manuscripts, all of which have '姡'.
 
 This example is a **`Headword`** from the "女" (woman) radical section. Since other manuscripts (異本, *ihon*) have the character '姡' (with the "女" woman radical), it is clear that there is a scribal error in the Kanchi-in manuscript.
 

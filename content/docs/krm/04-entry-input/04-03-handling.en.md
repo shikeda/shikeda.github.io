@@ -69,7 +69,7 @@ As illustrated by the preceding examples, the `remarks` in the `krm_notes` file 
 * **For `hanzi_entry` '向／後':**
     Erroneous **`Headword`**; should be '向後'. Okada (pp. 193-194) notes the use of 'ー' is appropriate for the Kōzan-ji ms.
 * **For `hanzi_entry` '姡':**
-    Miscopied **`Headword`**. Corrected to '姡' per Kōsan-ji, Renshō-in, & Sainen-ji mss.
+    Miscopied **`Headword`**. Corrected to '姡' per Kōsan-ji, Renjō-in, & Sainen-ji mss.
 
 ### `Omitted Characters` (脱字, *datsuji*)
 
