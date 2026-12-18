@@ -1,7 +1,7 @@
 ---
 title: "OllamaでPaddleOCR-VL-1.8-GGUFを動かす：宋版・漢文OCRの環境構築と検証メモ"
-date: 2026-12-18T07:00:00+09:00
-draft: true
+date: 2026-12-19T07:00:00+09:00
+draft: false
 description: "LM Studioを入れず、既存のOllama上で PaddleOCR-VL-1.8-GGUF を動かし、宋版・解説欄・HEIC画像で検証した手順をまとめる"
 tags:
 - "Ollama"
@@ -120,7 +120,7 @@ Thumbs.db
 ### GitHubプライベートリポジトリの作成（`gh` CLI）
 
 これは必要に応じて設定します。
-GitHubを使っていて、`gh`コマンドが使える場合です。
+`GitHub`を使っていて、`gh`コマンドが使える場合です。
 
 ```bash
 touch 02_images/.gitkeep 03_output/.gitkeep 04_md/.gitkeep
@@ -137,6 +137,8 @@ gh repo create project-ocr --private --source=. --remote=origin --push
 ## 4. Pythonスクリプト（フォルダ一括処理・HEIC対応）
 
 `temperature: 0` を指定しておくと、同じ画像に対する出力の再現性が高くなります。HEICファイルはOllamaが直接読めないことがあるため、`pillow-heif` でJPEGバイトデータに変換して渡します。
+
+スクリプトのファイル名は、`run_ocr.py`や`ocr_test.py`などわかりやすい名前にすればいいと思います。
 
 ```python
 from io import BytesIO
