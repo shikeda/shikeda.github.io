@@ -256,3 +256,81 @@ watch -n 1 nvidia-smi
 * **VLM単体ではレイアウト解析が弱点になりやすい**ため、見開きや解説欄つきの画像は「領域分割」「1列ずつの切り出し」で反復ハルシネーションを防ぐのが有効。
 * 画像枚数が増えて手動の座標分割が手間になったら、前処理（レイアウト解析）だけPaddlePaddleに任せ、文字認識をOllama（OpenAI互換エンドポイント `http://localhost:11434/v1`）に投げる `paddleocr doc_parser` 連携を検討する。
 
+---
+
+## 8. LM Studioでも同じ要点
+
+LM Studioでも、ここで整理したやり方（フォルダ一括処理・領域分割・1列ずつのOCR・`temperature: 0`での再現性確保・生テキストとMarkdownの2段階保存）をほぼそのまま使えます。
+
+LM Studioには OpenAI互換のローカルAPIサーバー（デフォルトで `http://localhost:1234/v1`）があります。Python側では `ollama` ライブラリを `openai` ライブラリに替え、画像は Data URL で渡します。フォルダ一括処理、領域分割、1列ずつのOCR、`03_output/` への生テキストと `04_md/` へのMarkdown保存は、下の `run_ocr` を呼ぶ側に残します。
+
+### LM Studio側でやる準備
+
+1. LM Studioで `PaddleOCR-VL-1.8 GGUF` をロードする。
+2. 左側の **Developer**（または Local Server）タブで、ローカルサーバーを起動する（通常 `http://127.0.0.1:1234`）。
+
+GUI上に、`http://localhost:1234/v1` のようなエンドポイントURLと、ロード中のモデル名（API Identifier）が表示されます。
+
+### Pythonスクリプト側の違い
+
+依存パッケージは次のとおりです。
+
+```bash
+pip install openai pillow pillow-heif
+
+```
+
+Ollama版は、HEICだけをJPEGバイト列にし、それ以外はファイルパスを渡していました。LM Studioでは、画像を JPEG の Data URL（`data:image/jpeg;base64,...`）にして渡します。
+
+```python
+import base64
+from io import BytesIO
+from pathlib import Path
+from openai import OpenAI
+from PIL import Image
+import pillow_heif
+
+pillow_heif.register_heif_opener()
+
+# LM Studioのローカルサーバーに接続（api_key は空でなければよい）
+client = OpenAI(base_url="http://localhost:1234/v1", api_key="lm-studio")
+# LM Studio画面に表示される API Identifier を書く
+MODEL = "paddleocr-vl-1.8-gguf"
+
+def image_to_data_url(img_path: Path) -> str:
+    """画像をJPEGのData URL（Base64）に変換する。HEICもこの経路で渡す。"""
+    with Image.open(img_path) as im:
+        buf = BytesIO()
+        im.convert("RGB").save(buf, format="JPEG", quality=95)
+        b64 = base64.b64encode(buf.getvalue()).decode("utf-8")
+    return f"data:image/jpeg;base64,{b64}"
+
+def run_ocr(img_path: Path, prompt: str = "OCR:") -> str:
+    data_url = image_to_data_url(img_path)
+    response = client.chat.completions.create(
+        model=MODEL,
+        messages=[
+            {
+                "role": "user",
+                "content": [
+                    {"type": "text", "text": prompt},
+                    {"type": "image_url", "image_url": {"url": data_url}},
+                ],
+            }
+        ],
+        temperature=0,
+    )
+    return response.choices[0].message.content
+
+```
+
+`run_ocr` の戻り値は、第4節と同じく `03_output/` にそのまま書き、整形したMarkdownは `04_md/` に分けます。
+
+この関数は PNG も含め、すべての画像を JPEG（quality 95）に変換してから渡します。細字の多い資料では、ファイルパスのまま渡した Ollama 版と結果がずれることがあります。
+
+### Ollama版との違い・注意点
+
+* **処理の骨格は同じです。** フォルダ一括処理、宋版のような複雑な画像の領域分割と1列切り出し、`03_output/`（生テキスト）と `04_md/`（整形Markdown）の分離、同一行が5行以上続く箇所の「要確認」は、同じロジックのまま `run_ocr` に渡せます。
+* **WSL2からWindows側のLM Studioへ繋ぐとき。** この記事の環境（Windows 11）では、WSL2から `localhost` に届くことが多いです。接続できないときは、Windows側のIPアドレスを `base_url` に書き、LM Studioのサーバー設定でネットワークからの接続を許可します。
+* **両方で使える書き方。** 第7節で触れたとおり、Ollamaにも OpenAI互換エンドポイント（`http://localhost:11434/v1`）があります。最初から `openai` ライブラリの形で書いておけば、`base_url` と `MODEL` を切り替えるだけで LM Studio と Ollama の両方に使えます。Ollama側のモデル名は `AuditAid/PaddleOCR-VL-1.8-GGUF` です。
+
