@@ -1,7 +1,7 @@
 ---
 title: "find と fd の基本と、宋版・古辞書データ整理のワンライナー"
-date: "2026-12-15"
-draft: true
+date: "2026-12-18T18:00:00+09:00"
+draft: false
 description: "macOSやLinux / WSL2向けに、標準の find と Rust製の fd の違いを整理し、宋版翻刻の字数チェックや古辞書TSVの横断検索に使うワンライナーを紹介する"
 tags:
 - "CLI"
