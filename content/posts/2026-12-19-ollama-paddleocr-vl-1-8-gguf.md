@@ -29,13 +29,12 @@ categories:
 
 ---
 
-## 2. プロジェクト構成とリポジトリ初期化
+## 2. プロジェクト構成
 
-画像ファイルや仮想環境をGit管理から外しつつ、スクリプト・Markdown・検証メモを残せるようにフォルダ構成を分けます。
+画像、OCRの生テキスト、整形済みのMarkdown、スクリプトを、用途ごとのフォルダに分けます。
 
 ```text
 project-ocr/
-├── .gitignore
 ├── 01_scripts/     # Ollama呼び出し用Pythonスクリプト
 ├── 02_images/      # 入力画像（PNG / JPG / HEIC 等）
 ├── 03_output/      # OCR生テキスト（そのまま保存）
@@ -71,12 +70,12 @@ cd ..
 
 ---
 
-## 3. 専用Python仮想環境（`.venv`）と `.gitignore`
+## 3. 専用Python仮想環境（`.venv`）
 
 既存の汎用仮想環境（`my_venv`）とは分け、プロジェクト内に `.venv` を作成します。Ollama経由でGGUF版を動かすだけなら、OpenCVやPaddlePaddle本体（`libgl1`, `libgomp1`, `paddlepaddle-gpu` 等）は入れず、最小構成で足ります。
 
 ```bash
-# 既存のvenvにいる場合は抜ける
+# 既存のvenvにいる場合だけ抜ける。入っていないときに実行するとエラーになる
 deactivate
 
 python3 -m venv .venv
@@ -88,57 +87,13 @@ pip install ollama pillow pillow-heif
 * `ollama`：ローカルOllama APIの呼び出し用
 * `pillow` / `pillow-heif`：画像処理およびiPhoneの **HEIC** 形式をメモリ上でJPEGバイト列に変換して渡すため
 
-### `.gitignore`
-
-```gitignore
-# Python仮想環境
-.venv/
-__pycache__/
-*.py[cod]
-*$py.class
-
-# 画像データ
-02_images/*
-!02_images/.gitkeep
-
-# OCR生出力（差分管理したい場合はコメントアウト）
-03_output/*
-!03_output/.gitkeep
-
-# エディタ・OS一時ファイル
-.DS_Store
-Thumbs.db
-*.swp
-*~
-.vscode/
-.cursor/
-.env
-.env.local
-
-```
-
-### GitHubプライベートリポジトリの作成（`gh` CLI）
-
-これは必要に応じて設定します。
-`GitHub`を使っていて、`gh`コマンドが使える場合です。
-
-```bash
-touch 02_images/.gitkeep 03_output/.gitkeep 04_md/.gitkeep
-git init -b main
-git add .
-git status
-git commit -m "Initial commit: setup project-ocr structure"
-gh repo create project-ocr --private --source=. --remote=origin --push
-
-```
-
 ---
 
 ## 4. Pythonスクリプト（フォルダ一括処理・HEIC対応）
 
 `temperature: 0` を指定しておくと、同じ画像に対する出力の再現性が高くなります。HEICファイルはOllamaが直接読めないことがあるため、`pillow-heif` でJPEGバイトデータに変換して渡します。
 
-スクリプトのファイル名は、`run_ocr.py`や`ocr_test.py`などわかりやすい名前にすればいいと思います。
+スクリプトは `01_scripts/run_ocr.py` として保存します。
 
 ```python
 from io import BytesIO
@@ -192,11 +147,28 @@ for img_path in image_paths:
 
 ```
 
-※今回はこれをベースに、Codexに以下の改良を加えてもらいました。
+※上のコードが行っているのは、`02_images/` の画像を読み、結果を `03_output/` に `.txt` で書くところまでです。第5節の結果は、これをベースに Codex へ次の改良を加えてもらったあとのものです。
 
 1. 画像パスを引数で渡せば1枚だけ処理、省略すればフォルダ一括処理
 2. 複雑なレイアウトでは領域分割し、縦書きの列を右から左へ1列ずつOCR
 3. 生テキストを `03_output/` に残したうえでMarkdownを `04_md/` に出力し、同一行が5行以上連続する箇所は「要確認」と表示
+
+### 未公開画像はエージェントに渡さない
+
+Ollamaでの推論と、Codex や Claude Code、Cursor などのAIエージェントとのやり取りでは、データの行き先が違います。
+
+`run_ocr.py` からローカルの Ollama（`http://localhost:11434`）を呼んでいるあいだ、画像もOCRの出力も、このPC（WSL2内）の外には出ません。インターネットを使うのは `ollama pull` でモデルを取得するときだけで、取得後はオフラインでも同じ処理が動きます。
+
+エージェントにスクリプトの作成と、ターミナルでの `.venv/bin/python 01_scripts/run_ocr.py` の実行を頼む段階では、送られるのは主にコード、ディレクトリ名、実行ログです。`02_images/` の画像そのものは、エージェントがファイルを開かない限り送られません。`03_output/` や `04_md/` を読ませて誤字や反復を直させたり、原画像を開いて列順を確認させたりすると、抽出テキストや画像がエージェントのサーバに送られます。
+
+高山寺の未公開資料のように、外部に出せない画像をローカルだけで処理するときは、役割を分けます。
+
+`run_ocr.py` のような単一スクリプトの小さな修正は、Ollama上のローカルLLM（この環境では `qwen3:14b`）で行います。スクリプトだけを渡せばよく、未公開画像は外に出ません。大規模な設計変更や、複雑な領域分割のロジックは、公開画像を使って Codex などのクラウド型エージェントに任せます。
+
+1. **クラウド型に任せる開発:** `demo.png` や、第5節で使った上海博物館の公開画像だけで、設計変更や領域分割の作成・調整・動作確認を行う。
+2. **本番の画像:** スクリプトが済んだら、エージェントは使わず、自分のターミナルから `.venv/bin/python 01_scripts/run_ocr.py` を実行する。
+3. **エージェントを開いたままにするとき:** プロンプトや `AGENTS.md` / `CLAUDE.md` に、「`02_images/` の画像は直接読まない」「`03_output/` と `04_md/` の中身は参照しない」と書いておく。
+4. **公開画像の探し方** `宋版`と`文化財`を指定して検索するか、国立国会図書館デジタルコレクション、国書データベース、京都大学貴重資料デジタルアーカイブなどで探してください。
 
 ---
 
@@ -252,7 +224,7 @@ watch -n 1 nvidia-smi
 
 ## 7. まとめ・今後の拡張ポイント
 
-* **まずはOllama単体＋軽量なPython環境で十分実用的**。LM Studioを別途入れなくても、普段のターミナル・AIエージェント環境からそのまま呼び出せる。
+* **まずはOllama単体＋軽量なPython環境で十分実用的**。LM Studioを別途入れなくても、普段のターミナルから呼び出せる。未公開画像をエージェントに渡さない分け方は、第4節に書いた。
 * **VLM単体ではレイアウト解析が弱点になりやすい**ため、見開きや解説欄つきの画像は「領域分割」「1列ずつの切り出し」で反復ハルシネーションを防ぐのが有効。
 * 画像枚数が増えて手動の座標分割が手間になったら、前処理（レイアウト解析）だけPaddlePaddleに任せ、文字認識をOllama（OpenAI互換エンドポイント `http://localhost:11434/v1`）に投げる `paddleocr doc_parser` 連携を検討する。
 
@@ -324,7 +296,7 @@ def run_ocr(img_path: Path, prompt: str = "OCR:") -> str:
 
 ```
 
-`run_ocr` の戻り値は、第4節と同じく `03_output/` にそのまま書き、整形したMarkdownは `04_md/` に分けます。
+`run_ocr` の戻り値は、第4節の掲載コードと同じく `03_output/` にそのまま書きます。`04_md/` へのMarkdownと、同一行が5行以上続くときの「要確認」は、第4節末の改良リストにあるもので、掲載しているコードには入っていません。
 
 この関数は PNG も含め、すべての画像を JPEG（quality 95）に変換してから渡します。細字の多い資料では、ファイルパスのまま渡した Ollama 版と結果がずれることがあります。
 
