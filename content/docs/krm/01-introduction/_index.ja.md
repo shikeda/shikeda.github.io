@@ -200,7 +200,7 @@ bookCollapseSection: true
 
 1767（明和4）年、慧察本の残欠本1帖。仏上・仏中の一部を残す。天理図書館・関西大学現蔵。
 複製は未公刊だが、
-[関西大学本](https://kotenseki.nijl.ac.jp/biblio/100302544/viewer/1)は画像が公開されている。
+[関西大学本](https://kokusho.nijl.ac.jp/biblio/100302544/1)は画像が公開されている。
 
 [宮内庁書陵部本](https://kokusho.nijl.ac.jp/biblio/100256105/4?ln=ja)も公開されている。
 これは関西大学本よりも天理図書館本に近い。先行研究では天理図書館本を用いることが多いが、

@@ -37,18 +37,30 @@ Digital Collections. The URL for *Butsujō* page 62 is as follows.
 
 https://dl.ndl.go.jp/info:ndljp/pid/2586891/37
 
-For the Renjō-in manuscript, reference is made to *Sanpō Ruiju Myōgishō* (鎮国守国神社蔵本三宝類聚名義抄;
-*Sanpō Ruiju Myōgishō*, Held by Chinkoku Shukoku Shrine; Benseisha, 1986).
+Facsimiles of the Renjō-in manuscript are available in two editions: *Chinkoku Shukoku Jinja-zō-bon
+Sanpō Ruiju Myōgishō* (鎮国守国神社蔵本三宝類聚名義抄; *Mikan Kokubun Shiryō*, supplementary vol. 2),
+edited by Ozaki Tomomitsu (Mikan Kokubun Shiryō Kankōkai, 1965), and the edition of the same title
+published by Benseisha (1986). The Benseisha edition offers the clearer reproduction.
 
-In the New Japanese Classical Text Comprehensive Database (新日本古典籍総合データベース) of the
-National Institute of Japanese Literature, the manuscript held by the Archives and Mausolea
-Department of the Imperial Household Agency (書陵部) can be viewed. The URL for the passage
-corresponding to page 62 of the *Butsujō* volume in the Kanchi-in manuscript is given below.
+The Mikan Kokubun Shiryō Kankōkai edition can be viewed in the National Diet Library Digital
+Collections through the "Transmission Service" (送信サービス), which is limited to individual users.
+Prior registration is required to use the "Transmission Service".
 
-https://kotenseki.nijl.ac.jp/biblio/100256105/viewer/75
+https://dl.ndl.go.jp/pid/8312707
 
-For the Kōzan-ji manuscript, reference is made to *Sanbō Ruiji-shū Kōzan-ji-bon* (三宝類字集　高山寺本;
-*Shin Tenri Toshokan Zenpon Sōsho*, vol. 8; Yagi Shoten, 2016).
+
+Facsimiles of the Kōzan-ji manuscript are available in three publications:
+*Kōzan-ji-bon Ruiju Myōgishō* (高山寺本類聚名義抄; *Kokugo Kokubun*, special issue no. 2, edited by the
+Kokugogaku Kokubungaku Kenkyūshitsu, Faculty of Letters, Kyoto University, March 1951);
+*Wamyō Ruijushō Kōzan-ji-bon; Sanbō Ruijishū Kōzan-ji-bon* (和名類聚抄　高山寺本；三宝類字集　高山寺本;
+*Tenri Toshokan Zenpon Sōsho*, Washo no Bu, vol. 2; Yagi Shoten, 1971); and
+*Sanbō Ruijishū Kōzan-ji-bon* (三宝類字集　高山寺本; *Shin Tenri Toshokan Zenpon Sōsho*, vol. 8;
+Yagi Shoten, 2016). The third is a high-resolution color edition and is the one to consult.
+
+The facsimile in the first of these, *Kokugo Kokubun* special issue no. 2, can be viewed in the National
+Diet Library Digital Collections through the "Transmission Service".
+
+https://dl.ndl.go.jp/pid/8312705
 
 The best-known exemplars of the Sainenji manuscript are those held by Tenri Central Library and
 Kansai University.
@@ -56,17 +68,17 @@ Kansai University.
 Since the Tenri Central Library exemplar is unpublished, a facsimile must be obtained by applying
 directly to the library.
 
-In the New Japanese Classical Text Comprehensive Database of the National Institute of Japanese
-Literature, the Kansai University exemplar can be viewed. The URL for the passage corresponding to
+In the Kokusho Database (国書データベース) provided by the National Institute of Japanese Literature,
+the Kansai University exemplar can be viewed. The URL for the passage corresponding to
 page 62 of the *Butsujō* volume in the Kanchi-in manuscript is given below.
 
-https://kotenseki.nijl.ac.jp/biblio/100302544/viewer/43
+https://kokusho.nijl.ac.jp/biblio/100302544/43
 
-In addition, digitized microfilm images of the Archives and Mausolea Department exemplar can be
-viewed. The URL for the passage corresponding to page 62 of the *Butsujō* volume in the Kanchi-in
-manuscript is given below.
+In addition, digitized microfilm images of the Archives and Mausolea Department of the Imperial
+Household Agency exemplar can be viewed. The URL for the passage corresponding to page 62 of the
+*Butsujō* volume in the Kanchi-in manuscript is given below.
 
-https://kotenseki.nijl.ac.jp/biblio/100256105/viewer/37
+https://kokusho.nijl.ac.jp/biblio/100256105/37
 
 Comparing the Tenri Central Library, Kansai University, and Archives and Mausolea Department
 exemplars, the Kansai University exemplar appears to contain a certain number of scribal errors
