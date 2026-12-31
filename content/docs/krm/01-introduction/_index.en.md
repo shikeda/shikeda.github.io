@@ -153,7 +153,12 @@ Although only the *Hōbu-jō* (Upper Dharma) section of the original compilation
 ### Original Compilation
 
 **Zushoryō Manuscript**  
-Formerly held in the collection of the Shimizudani Kimiyasu family and currently preserved by the Archives and Mausolea Department of the Imperial Household Agency (*Kunai-chō Shoryōbu*), this manuscript was first published in 1950 as a facsimile edition titled *Zushoryōbon Ruiju Myōgishō*, retaining its original Japanese-style binding. The edition includes an introductory essay by Hashimoto Fumio and is available for viewing via the [National Diet Library Digital Collections](https://dl.ndl.go.jp/info:ndljp/pid/2458012).
+Formerly held in the collection of the Shimizudani Kimiyasu family and currently preserved by the Archives and Mausolea Department of the Imperial Household Agency (*Kunai-chō Shoryōbu*), this manuscript was first published in 1950 as a facsimile edition titled *Zushoryōbon Ruiju Myōgishō*, retaining its original Japanese-style binding. The edition includes an introductory essay by Hashimoto Fumio.
+
+Viewing:
+
+  - Publicly available via the [National Diet Library Digital Collections](https://dl.ndl.go.jp/info:ndljp/pid/2458012) (no login required).
+  - Also viewable in the Shoryōbu Catalog and Image Database of the Archives and Mausolea Department of the Imperial Household Agency ([viewer](https://shoryobu.kunaicho.go.jp/Toshoryo/Viewer/1000629270000/aaab5460f16b4f4082f0b8fe6f2ea08b)). Shelf mark: 503・212; title: 聚名義抄　（法（前半部）残欠・別本）.
 
 A Western-style bound edition was reissued in 1969, followed by a revised edition in 1976 featuring a complete set of indices—for sources, *kana* glosses, and Chinese characters—accompanied by commentary by Tsukishima Hiroshi, a *kana* index by Miyazawa Toshimasa, and a kanji index by Sakai Kenji.
 
@@ -167,7 +172,7 @@ On March 26, 2025, a color version of the manuscript was made publicly available
 Originally housed at Tō-ji’s Kanchi-in, this complete manuscript—consisting of one volume of section headings and ten volumes of main text—is now preserved at the Tenri Central Library. According to colophons, it was copied by Jinen in 1241 (Ninji 2) and later recopied by Kenkei in 1251 (Kenchō 3).  
 Several facsimile and reproduction editions exist. The commonly cited versions are listed below, followed by brief descriptions:
 
-  - **Kichōtosho Edition (1937):** A collotype facsimile edition in its original format, published by the Kichōtosho Fukuseikai, with commentary by Yamada Yoshio. Available via the [National Diet Library Digital Collections](https://dl.ndl.go.jp/info:ndljp/pid/2609857?tocOpened=1).
+  - **Kichōtosho Edition (1937):** A collotype facsimile edition in its original format, published by the Kichōtosho Fukuseikai, with commentary by Yamada Yoshio. Publicly available via the [National Diet Library Digital Collections](https://dl.ndl.go.jp/info:ndljp/pid/2609857?tocOpened=1) (no login required).
 
   - **Koten Zenshū Edition (1938–1940):** Reproduced using letterpress printing by the Nihon Koten Zenshū Kankōkai, including kana and kanji indexes edited by Masamune Atsuo.
 
@@ -180,11 +185,30 @@ Several facsimile and reproduction editions exist. The commonly cited versions a
 
 **Renjō-in Manuscript**  
 Previously held at Kōfuku-ji’s Renjō-in, this fragmentary manuscript (3 volumes) is now in the possession of Chinkoku Shukoku Shrine (Kuwana City, Mie Prefecture). Copied in the late Kamakura to early Muromachi period, it is also referred to as the Chinkoku Shukoku Shrine Manuscript.  
-It comprises: Volume 1 (corresponding to *Butsu-jō* and *Butsu-chū* in the Kanchi-in Manuscript); Volume 2 (covering up to mid-*Hō-jō*); and Volume 3 (corresponding to *Sō*). A facsimile edition was issued in 1965 by the Mikkan Kokubun Shiryō Kankōkai under the title *Sanpō Ruiju Myōgishō*, with commentary by Ozaki Satoakira. A clearer reproduction was issued in 1986 by Benseisha.
+It comprises: Volume 1 (corresponding to *Butsu-jō* and *Butsu-chū* in the Kanchi-in Manuscript); Volume 2 (covering up to mid-*Hō-jō*); and Volume 3 (corresponding to *Sō*). Two facsimile editions exist:
+
+  - **Mikan Kokubun Shiryō Edition (1965):** Published by the Mikan Kokubun Shiryō Kankōkai, with commentary by Ozaki Satoakira. *Chinkoku Shukoku Jinja-zō-bon Sanpō Ruiju Myōgishō* (鎮国守国神社蔵本三宝類聚名義抄; *Mikan Kokubun Shiryō*, supplementary vol. 2).
+  - **Benseisha Edition (1986):** A reissue published by Benseisha, titled *Chinkoku Shukoku Jinja-zō-bon Sanpō Ruiju Myōgishō*. It is clearer than the Mikan Kokubun Shiryō Edition.
+
+Viewing:
+
+  - The Mikan Kokubun Shiryō Edition can be viewed in the [National Diet Library Digital Collections](https://dl.ndl.go.jp/pid/8312707) through the "Transmission Service" (送信サービス), which is limited to individual users (prior registration required).
+  - The Benseisha Edition is not available online.
 
 **Kōsan-ji Manuscript**  
 Formerly held at Kōsan-ji and now preserved at the Tenri Central Library via the Hōrei Collection. This manuscript was copied during the Insei period (late Heian).  
-It consists of two fragmentary volumes corresponding to *Butsu-jō* and *Butsu-chū* of the Kanchi-in Manuscript. The first folio lists section headings under the title *Sanbō Ruiji-shū Kan-jō*, and the main text begins with *Butsuhō Ruiji-shū Kan-jō I / Section 1: Jin*. This corresponds to the entry in the *Kōsan-ji Shōgyō Mokuroku* (Kenchō Inventory), which records *Sanpō Ruiji-shū* as a six-volume work. In 2016, a high-resolution color facsimile was published as Vol. 8 of the *Shin Tenri Toshokan Zenpon Sōsho*, with commentary by Yamamoto Hideto.
+It consists of two fragmentary volumes corresponding to *Butsu-jō* and *Butsu-chū* of the Kanchi-in Manuscript. The first folio lists section headings under the title *Sanbō Ruiji-shū Kan-jō*, and the main text begins with *Butsuhō Ruiji-shū Kan-jō I / Section 1: Jin*. This corresponds to the entry in the *Kōsan-ji Shōgyō Mokuroku* (Kenchō Inventory), which records *Sanpō Ruiji-shū* as a six-volume work. 
+
+Three facsimile editions exist:
+
+  - **Kokugo Kokubun Special Issue Edition (1951):** *Kōzan-ji-bon Ruiju Myōgishō* (高山寺本類聚名義抄), *Kokugo Kokubun*, special issue no. 2, edited by the Kokugogaku Kokubungaku Kenkyūshitsu, Faculty of Letters, Kyoto University.
+  - **Old Tenri Edition (1971):** *Wamyō Ruijushō Kōzan-ji-bon; Sanbō Ruijishū Kōzan-ji-bon* (和名類聚抄　高山寺本；三宝類字集　高山寺本), *Tenri Toshokan Zenpon Sōsho*, Washo no Bu, vol. 2, Yagi Shoten, with commentary by Watanabe Minoru.
+  - **New Tenri Edition (2016):** *Sanbō Ruijishū Kōzan-ji-bon* (三宝類字集　高山寺本), *Shin Tenri Toshokan Zenpon Sōsho*, vol. 8, Yagi Shoten, with commentary by Yamamoto Hideto. This is a high-resolution color edition and is the one to consult.
+
+Viewing:
+
+  - The Kokugo Kokubun Special Issue Edition can be viewed in the [National Diet Library Digital Collections](https://dl.ndl.go.jp/pid/8312705) through the "Transmission Service".
+  - The Old Tenri and New Tenri Editions are not available online.
 
 **Sainen-ji Manuscript**  
 A one-volume fragment transcribed in 1767 (Meiwa 4), based on the Eissatsu Manuscript, preserving portions of *Butsu-jō* and *Butsu-chū*. Now held by both the Tenri Central Library and Kansai University. Although no printed facsimile exists, [images of the Kansai University copy](https://kokusho.nijl.ac.jp/biblio/100302544/1) are publicly available.  
@@ -192,7 +216,12 @@ A one-volume fragment transcribed in 1767 (Meiwa 4), based on the Eissatsu Manus
 
 **Hōbodai-in Manuscript**  
 A one-volume fragment covering the “Ship” (舟) through “Dog” (犬) sections of *Butsu-ge* in the Kanchi-in Manuscript, likely copied in the late Kamakura period.  
-A facsimile edition was published in 2002 by Taishō University Press, with commentary by Kurashima Tokihisa. A wakun index compiled by the same scholar was published in 2006 by the same press.
+The facsimile and the index are as follows.
+
+  - Kurashima Tokihisa (ed.), *Hōbodai-in-bon Ruiju Myōgishō* (宝菩提院本類聚名義抄), Taishō University Press, October 2002.
+  - Kurashima Tokihisa (ed.), *Hōbodai-in-bon Ruiju Myōgishō Wakun Sakuin* (宝菩提院本類聚名義抄和訓索引), Taishō University Press, March 2006.
+
+Viewing: not available online.
 
 ## Indexes
 

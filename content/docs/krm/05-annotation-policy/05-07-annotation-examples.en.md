@@ -39,7 +39,7 @@ https://dl.ndl.go.jp/info:ndljp/pid/2586891/37
 
 Facsimiles of the Renjō-in manuscript are available in two editions: *Chinkoku Shukoku Jinja-zō-bon
 Sanpō Ruiju Myōgishō* (鎮国守国神社蔵本三宝類聚名義抄; *Mikan Kokubun Shiryō*, supplementary vol. 2),
-edited by Ozaki Tomomitsu (Mikan Kokubun Shiryō Kankōkai, 1965), and the edition of the same title
+edited by Ozaki Satoakira (Mikan Kokubun Shiryō Kankōkai, 1965), and the edition of the same title
 published by Benseisha (1986). The Benseisha edition offers the clearer reproduction.
 
 The Mikan Kokubun Shiryō Kankōkai edition can be viewed in the National Diet Library Digital
